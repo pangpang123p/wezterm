@@ -48,6 +48,7 @@ User facing docs and guide at: <a style="font-weight: bold;" href="https://wezte
 ## 使用方法
 
 ### 1. 安装 `wezterm` 终端
+    or---2. windowns官网安装"https://wezterm.org/install/windows.html"名为“Windows (setup.exe) ”文件，安装目录：`C:\soft\WezTerm-windows` (可根据实际情况调整)
 
 [WezTerm 终端](https://github.com/wezterm/wezterm/releases)
 
@@ -67,8 +68,8 @@ sudo pacman -S wezterm
 ### 2. 环境配置
 #### Windows
 
-1. 下载本储存库压缩包
-2. 解压压缩包
+1. 下载本仓库配置文件压缩包
+2. 解压配置文件压缩包wezterm_master目录下文件
 3. 将解压的文件放入：`%USERPROFILE%\.config\wezterm` 目录底下
    - 例如：`C:\Users\YourUsername\.config\wezterm`
 
@@ -152,8 +153,13 @@ win+r 输入 regedit 打开注册表编辑器，依次展开`HKEY_CLASSES_ROOT`
 ![image-20240905172247861](img/image-20240905172247861.png)  
 
 然后右键新建一个项`command`，编辑 `（默认）` 数据：`"C:\soft\WezTerm-windows\wezterm-gui" start --no-auto-connect --cwd "%V\\"`
+C:\soft\WezTerm-windows\wezterm-gui为你的电脑安装wezterm-gui.exe所在路径，替换“C:\soft\WezTerm-windows\”为对应
 
 ![image-20240905172308289](img/image-20240905172308289.png)  
+
+更换wezterm背景：
+路径：C:\用户\用户名（自定义）\.config\wezterm\backdrops
+图片名称替换为：dark.png
 
 
 
